@@ -1,0 +1,10 @@
+node_modules/
+dist/
+frontend/node_modules/
+frontend/dist/
+artifacts/
+demo_captures/
+*.mp4
+.env
+.env.*
+.DS_Store

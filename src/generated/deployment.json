@@ -1,0 +1,40 @@
+{
+  "network": "QDay Aevum Testnet",
+  "chainId": 44005,
+  "rpcUrl": "https://rpc-test.qday.info",
+  "explorerUrl": "https://explorer-test.qday.info",
+  "tUsd8Address": "0x456569838f1d43009A91ebA4263147Afd7233483",
+  "escrowAddress": "0x10925bdbba3e8b6e29f4a3732113a5803db9c3e6",
+  "deployer": "0x52d4789081439A3d22673773F3071330C30AF600",
+  "deployedAt": "2026-11-30T05:43:34.954Z",
+  "verifiedTxs": [
+    {
+      "step": "Deploy AevumMilestoneEscrow",
+      "hash": "0x6897661d0d15bb4153791bc1d48349ac46c727749c8d42cb180b7292d372e27e"
+    },
+    {
+      "step": "Create Invoice #1 (4.00 tUSD8)",
+      "hash": "0x43e5095e0c20ad4ecaaba19248bb4d9baf111537aafc5dfa2bf2f2d0e8027188"
+    },
+    {
+      "step": "Approve 4.50 tUSD8 for Escrow",
+      "hash": "0x53a551d80fd73c4e37133c8c03664f793a1cbed4a15f59c1abf5285593f280c6"
+    },
+    {
+      "step": "Fund Invoice #1 (4.00 tUSD8)",
+      "hash": "0x0c9012345b0596a8d56322ff17f097155556f976c4458f8e4270be13f5e6f69f"
+    },
+    {
+      "step": "Release Milestone 1 (1.60 tUSD8)",
+      "hash": "0x9b01aeff579d879deb01cc78a8b01a64e672bdf62ebb533519d6ea5422f944be"
+    },
+    {
+      "step": "Release Milestone 2 (2.40 tUSD8 Final)",
+      "hash": "0x9cc326bdfd1c8c845978e51ca07ea4898d475c47b15c07e7f4fd0362c3f5595e"
+    },
+    {
+      "step": "Create & Fund Active Invoice #2 (0.50 tUSD8)",
+      "hash": "0xcca4975be059736060ec2d2c0b047531692ba513c17256a27040e954e1c276d8"
+    }
+  ]
+}
